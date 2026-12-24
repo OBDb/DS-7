@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_VSS_ESP: 0
   response: 6820562D8020000
+- expected_values:
+    DS_VSS_ESP: 4.82782
+  response: 6820562D802026A

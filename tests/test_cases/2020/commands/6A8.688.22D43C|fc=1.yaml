@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_REVERSE_GEAR: 0
   response: 6880462D43C00
+- expected_values:
+    DS_REVERSE_GEAR: 1
+  response: 6880462D43C01

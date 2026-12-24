@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_NUM_ACTIVATIONS_C1: 313798
   response: 6890762D7420004C9C6
+- expected_values:
+    DS_NUM_ACTIVATIONS_C1: 313799
+  response: 6890762D7420004C9C7

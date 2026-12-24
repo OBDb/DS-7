@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     DS_DATE: 17210627.4
   response: 6880762D4CA0A422222
+- expected_values:
+    DS_DATE: 17226422.3
+  response: 6880762D4CA0A448B1F

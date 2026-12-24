@@ -1,6 +1,9 @@
 command_id: 6A9.689.22D555|fc=1
 test_cases:
 - expected_values:
+    DS_ECT_6A9: 37
+  response: 6890462D5554D
+- expected_values:
     DS_ECT_6A9: 42
   response: 6890462D55552
 - expected_values:

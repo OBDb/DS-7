@@ -4,6 +4,9 @@ test_cases:
     DS_APPROXIMATE_POS: 10.0625
   response: 6880562D4EC0508
 - expected_values:
+    DS_APPROXIMATE_POS: 10.10156
+  response: 6880562D4EC050D
+- expected_values:
     DS_APPROXIMATE_POS: 60.74219
   response: 6880562D4EC1E5F
 - expected_values:

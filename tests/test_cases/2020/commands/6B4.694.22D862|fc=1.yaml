@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DS_HV_BATT_SOC_MIN: 17
   response: 6940462D86211
+- expected_values:
+    DS_HV_BATT_SOC_MIN: 96
+  response: 6940462D86260

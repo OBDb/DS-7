@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_NUM_SHIFT_SOLENOID_OPERATED_SC4: 14068
   response: 6890762D754000036F4
+- expected_values:
+    DS_NUM_SHIFT_SOLENOID_OPERATED_SC4: 14071
+  response: 6890762D754000036F7

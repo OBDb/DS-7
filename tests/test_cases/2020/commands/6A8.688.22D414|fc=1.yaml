@@ -1,5 +1,8 @@
 command_id: 6A8.688.22D414|fc=1
 test_cases:
 - expected_values:
+    DS_AAT_6A8: 7
+  response: 6880562D4140007
+- expected_values:
     DS_AAT_6A8: 12
   response: 6880562D414000C

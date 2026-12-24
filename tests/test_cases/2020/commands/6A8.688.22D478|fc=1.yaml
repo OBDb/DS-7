@@ -7,5 +7,8 @@ test_cases:
     DS_STARTER_DUTY: 1
   response: 6880562D478000A
 - expected_values:
+    DS_STARTER_DUTY: 1.1
+  response: 6880562D478000B
+- expected_values:
     DS_STARTER_DUTY: 1.6
   response: 6880562D4780010

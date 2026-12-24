@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_NUM_ACTIVATIONS_CLU_C3: 212179
   response: 6890762D74400033CD3
+- expected_values:
+    DS_NUM_ACTIVATIONS_CLU_C3: 212180
+  response: 6890762D74400033CD4

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_RL_WHL_SPD: 0
   response: 6890562D5310000
+- expected_values:
+    DS_RL_WHL_SPD: 1.91
+  response: 6890562D53100BF

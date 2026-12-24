@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_T_DIFF_HOTEST: 0
   response: 6940462D87800
+- expected_values:
+    DS_T_DIFF_HOTEST: 2
+  response: 6940462D87802
