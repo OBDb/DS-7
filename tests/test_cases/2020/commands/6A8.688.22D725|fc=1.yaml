@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D725|fc=1
+test_cases:
+- expected_values:
+    DS_STOP_START_FUNCTION: 1
+  response: 6880462D72501
+- expected_values:
+    DS_STOP_START_FUNCTION: 9
+  response: 6880462D72509

@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D551|fc=1
+test_cases:
+- expected_values:
+    DS_COMPUTER_POWER_SUP_V: 12.3
+  response: 6890462D5517B
+- expected_values:
+    DS_COMPUTER_POWER_SUP_V: 14.2
+  response: 6890462D5518E
+- expected_values:
+    DS_COMPUTER_POWER_SUP_V: 14.3
+  response: 6890462D5518F

@@ -1,0 +1,11 @@
+command_id: 6B4.694.22D822|fc=1
+test_cases:
+- expected_values:
+    DS_SERVICE_CELL_V: 1.225
+  response: 6940562D82204C9
+- expected_values:
+    DS_SERVICE_CELL_V: 1.412
+  response: 6940562D8220584
+- expected_values:
+    DS_SERVICE_CELL_V: 1.413
+  response: 6940562D8220585

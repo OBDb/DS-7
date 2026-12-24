@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D472|fc=1
+test_cases:
+- expected_values:
+    DS_LOW_P_FUEL_PMP: 6
+  response: 6880562D4720258
+- expected_values:
+    DS_LOW_P_FUEL_PMP: 12.24
+  response: 6880562D47204C8
+- expected_values:
+    DS_LOW_P_FUEL_PMP: 13.31
+  response: 6880562D4720533
+- expected_values:
+    DS_LOW_P_FUEL_PMP: 16.11
+  response: 6880562D472064B

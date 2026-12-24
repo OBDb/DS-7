@@ -1,0 +1,11 @@
+command_id: 6B4.694.22D872|fc=1
+test_cases:
+- expected_values:
+    DS_MAX_POWER_BAT_CAN_30: -499.06256
+  response: 6940762D87200000078
+- expected_values:
+    DS_MAX_POWER_BAT_CAN_30: -499.04694
+  response: 6940762D8720000007A
+- expected_values:
+    DS_MAX_POWER_BAT_CAN_30: -499.03912
+  response: 6940762D8720000007B

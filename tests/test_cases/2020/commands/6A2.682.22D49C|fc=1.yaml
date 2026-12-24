@@ -1,0 +1,5 @@
+command_id: 6A2.682.22D49C|fc=1
+test_cases:
+- expected_values:
+    DS_ODO_6A2: 104540
+  response: 6820762D49C0001985C

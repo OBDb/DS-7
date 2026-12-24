@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D464|fc=1,din=C0
+test_cases:
+- expected_values:
+    DS_OIL_P_REFERENCE: 0
+  response: 6880562D4640000
+- expected_values:
+    DS_OIL_P_REFERENCE: 3.831
+  response: 6880562D4640EF7
+- expected_values:
+    DS_OIL_P_REFERENCE: 3.841
+  response: 6880562D4640F01

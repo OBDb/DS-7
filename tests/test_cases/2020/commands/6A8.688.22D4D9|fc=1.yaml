@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D4D9|fc=1
+test_cases:
+- expected_values:
+    DS_TURBOCHARGER_P_MEAS: 3693
+  response: 6880562D4D90E6D
+- expected_values:
+    DS_TURBOCHARGER_P_MEAS: 8666
+  response: 6880562D4D921DA
+- expected_values:
+    DS_TURBOCHARGER_P_MEAS: 12039
+  response: 6880562D4D92F07
+- expected_values:
+    DS_TURBOCHARGER_P_MEAS: 13059
+  response: 6880562D4D93303

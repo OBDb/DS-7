@@ -1,0 +1,8 @@
+command_id: 6A6.686.22D709|fc=1
+test_cases:
+- expected_values:
+    DS_ICE_STATE: 'Off'
+  response: 6860462D70901
+- expected_values:
+    DS_ICE_STATE: Running
+  response: 6860462D70903

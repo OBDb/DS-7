@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D553|fc=1
+test_cases:
+- expected_values:
+    DS_ENG_OP_MODE: 0
+  response: 6890562D5530000
+- expected_values:
+    DS_ENG_OP_MODE: 795
+  response: 6890562D55318D8
+- expected_values:
+    DS_ENG_OP_MODE: 1398
+  response: 6890562D5532BB0
