@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_NUM_SHIFT_SOLENOID: 51295
   response: 6890762D7520000C85F
+- expected_values:
+    DS_NUM_SHIFT_SOLENOID: 51307
+  response: 6890762D7520000C86B

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_GEAR_SHIFT_LEVER_POS_ON: 0
   response: 6890462D50000
+- expected_values:
+    DS_GEAR_SHIFT_LEVER_POS_ON: 3
+  response: 6890462D50003

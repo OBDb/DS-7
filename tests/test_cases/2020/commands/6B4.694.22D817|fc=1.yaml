@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_BAT_MAX_UNIT_T: -25
   response: 6940462D8170F
+- expected_values:
+    DS_BAT_MAX_UNIT_T: -18
+  response: 6940462D81716

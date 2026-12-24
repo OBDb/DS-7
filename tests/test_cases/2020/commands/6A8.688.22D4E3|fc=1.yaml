@@ -1,6 +1,9 @@
 command_id: 6A8.688.22D4E3|fc=1
 test_cases:
 - expected_values:
+    DS_TQ_CORRESPONDING: 0
+  response: 6880562D4E30000
+- expected_values:
     DS_TQ_CORRESPONDING: -100
   response: 6880562D4E3F9C0
 - expected_values:

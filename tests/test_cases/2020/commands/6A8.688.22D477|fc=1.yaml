@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_ENG_STOP_TIME: 7549
   response: 6880762D47700001D7D
+- expected_values:
+    DS_ENG_STOP_TIME: 13164
+  response: 6880762D4770000336C
