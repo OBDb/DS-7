@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D4E2|fc=1
+test_cases:
+- expected_values:
+    DS_ESTIMATED_TQ: 0.875
+  response: 6880562D4E2000E
+- expected_values:
+    DS_ESTIMATED_TQ: 3.0625
+  response: 6880562D4E20031
+- expected_values:
+    DS_ESTIMATED_TQ: 3.1875
+  response: 6880562D4E20033
+- expected_values:
+    DS_ESTIMATED_TQ: 3.875
+  response: 6880562D4E2003E

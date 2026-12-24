@@ -1,0 +1,8 @@
+command_id: 6B4.694.22D862|fc=1
+test_cases:
+- expected_values:
+    DS_HV_BATT_SOC_MIN: 16
+  response: 6940462D86210
+- expected_values:
+    DS_HV_BATT_SOC_MIN: 17
+  response: 6940462D86211

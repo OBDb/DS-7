@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D499|fc=1
+test_cases:
+- expected_values:
+    DS_CRANK_SPD_DETERMINED: 0
+  response: 6880562D4990000
+- expected_values:
+    DS_CRANK_SPD_DETERMINED: 832.5
+  response: 6880562D4990681
+- expected_values:
+    DS_CRANK_SPD_DETERMINED: 1401
+  response: 6880562D4990AF2

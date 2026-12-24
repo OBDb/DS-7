@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D4AA|fc=1
+test_cases:
+- expected_values:
+    DS_SET_SPD_ELEC_COOLING: 0
+  response: 6880562D4AA0000
+- expected_values:
+    DS_SET_SPD_ELEC_COOLING: 9
+  response: 6880562D4AA0999

@@ -1,0 +1,14 @@
+command_id: 6B4.694.22D815|fc=1
+test_cases:
+- expected_values:
+    DS_HVBAT_VOLT: 209.375
+    DS_HV_BATT_V: 335
+  response: 6940562D8150D16
+- expected_values:
+    DS_HVBAT_VOLT: 210.6875
+    DS_HV_BATT_V: 337.1
+  response: 6940562D8150D2B
+- expected_values:
+    DS_HVBAT_VOLT: 211.875
+    DS_HV_BATT_V: 339
+  response: 6940562D8150D3E

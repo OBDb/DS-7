@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D4EA|fc=1
+test_cases:
+- expected_values:
+    DS_TURBOCHARGER_POS: 10.06
+  response: 6880562D4EA03EE
+- expected_values:
+    DS_TURBOCHARGER_POS: 60.85
+  response: 6880562D4EA17C5
+- expected_values:
+    DS_TURBOCHARGER_POS: 60.93
+  response: 6880562D4EA17CD
+- expected_values:
+    DS_TURBOCHARGER_POS: 99.77
+  response: 6880562D4EA26F9

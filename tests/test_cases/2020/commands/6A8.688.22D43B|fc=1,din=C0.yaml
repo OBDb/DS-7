@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D43B|fc=1,din=C0
+test_cases:
+- expected_values:
+    DS_OIL_P_REGULATION: 0
+  response: 6880562D43B0000
+- expected_values:
+    DS_OIL_P_REGULATION: 362
+  response: 6880562D43B0E24
+- expected_values:
+    DS_OIL_P_REGULATION: 469.6
+  response: 6880562D43B1258

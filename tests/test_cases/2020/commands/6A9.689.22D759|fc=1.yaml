@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D759|fc=1
+test_cases:
+- expected_values:
+    DS_NUM_ACTIVATIONS_C4: 1899005
+  response: 6890762D759001CF9FD

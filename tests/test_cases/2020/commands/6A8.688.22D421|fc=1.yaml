@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D421|fc=1
+test_cases:
+- expected_values:
+    DS_AC_P: 9.637
+  response: 6880562D42125A5
+- expected_values:
+    DS_AC_P: 9.691
+  response: 6880562D42125DB
+- expected_values:
+    DS_AC_P: 11.482
+  response: 6880562D4212CDA
+- expected_values:
+    DS_AC_P: 11.862
+  response: 6880562D4212E56

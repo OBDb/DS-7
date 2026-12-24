@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D47D|fc=1
+test_cases:
+- expected_values:
+    DS_OIL_T: 38.45999
+  response: 6880562D47D0C2C
+- expected_values:
+    DS_OIL_T: 38.65999
+  response: 6880562D47D0C2E
+- expected_values:
+    DS_OIL_T: 39.35999
+  response: 6880562D47D0C35
+- expected_values:
+    DS_OIL_T: 40.75999
+  response: 6880562D47D0C43

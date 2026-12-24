@@ -1,0 +1,5 @@
+command_id: 6A2.682.22D802|fc=1
+test_cases:
+- expected_values:
+    DS_VSS_ESP: 0
+  response: 6820562D8020000

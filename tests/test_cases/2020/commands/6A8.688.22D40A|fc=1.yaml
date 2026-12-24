@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D40A|fc=1
+test_cases:
+- expected_values:
+    DS_ECT_CORRECTED: 42
+  response: 6880562D40A002A
+- expected_values:
+    DS_ECT_CORRECTED: 53
+  response: 6880562D40A0035
+- expected_values:
+    DS_ECT_CORRECTED: 62
+  response: 6880562D40A003E

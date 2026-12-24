@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D801|fc=1
+test_cases:
+- expected_values:
+    DS_VEH_HOUR_METER: 17210486
+  response: 6890762D8010A421C9C
+- expected_values:
+    DS_VEH_HOUR_METER: 17210583.6
+  response: 6890762D8010A42206C
+- expected_values:
+    DS_VEH_HOUR_METER: 17210651.5
+  response: 6890762D8010A422313
