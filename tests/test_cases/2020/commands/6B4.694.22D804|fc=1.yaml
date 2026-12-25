@@ -10,5 +10,11 @@ test_cases:
     DS_HV_BUS_V: 336.6
   response: 6940562D8040D26
 - expected_values:
+    DS_HV_BUS_V: 374.6
+  response: 6940562D8040EA2
+- expected_values:
+    DS_HV_BUS_V: 387
+  response: 6940562D8040F1E
+- expected_values:
     DS_HV_BUS_V: 397.5
   response: 6940562D8040F87

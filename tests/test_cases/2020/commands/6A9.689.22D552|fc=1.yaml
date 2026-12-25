@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DS_AAT_6A9: 12.5
   response: 6890462D55269
+- expected_values:
+    DS_AAT_6A9: 13.5
+  response: 6890462D5526B

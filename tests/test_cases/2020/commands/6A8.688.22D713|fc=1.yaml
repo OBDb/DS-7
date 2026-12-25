@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     DS_REVERSIBLE_GEN_V: 14.4375
   response: 6880562D71300E7
+- expected_values:
+    DS_REVERSIBLE_GEN_V: 14.5625
+  response: 6880562D71300E9
