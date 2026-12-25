@@ -4,6 +4,9 @@ test_cases:
     DS_SERVICE_CELL_V: 1.225
   response: 6940562D82204C9
 - expected_values:
+    DS_SERVICE_CELL_V: 1.311
+  response: 6940562D822051F
+- expected_values:
     DS_SERVICE_CELL_V: 1.412
   response: 6940562D8220584
 - expected_values:
@@ -12,3 +15,6 @@ test_cases:
 - expected_values:
     DS_SERVICE_CELL_V: 1.425
   response: 6940562D8220591
+- expected_values:
+    DS_SERVICE_CELL_V: 1.437
+  response: 6940562D822059D

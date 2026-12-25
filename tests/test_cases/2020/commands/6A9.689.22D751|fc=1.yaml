@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DS_NUM_LINE_P_CTRL: 201722
   response: 6890762D751000313FA
+- expected_values:
+    DS_NUM_LINE_P_CTRL: 201726
+  response: 6890762D751000313FE

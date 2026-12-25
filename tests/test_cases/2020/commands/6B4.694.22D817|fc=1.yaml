@@ -1,6 +1,9 @@
 command_id: 6B4.694.22D817|fc=1
 test_cases:
 - expected_values:
+    DS_BAT_MAX_UNIT_T: -30
+  response: 6940462D8170A
+- expected_values:
     DS_BAT_MAX_UNIT_T: -25
   response: 6940462D8170F
 - expected_values:

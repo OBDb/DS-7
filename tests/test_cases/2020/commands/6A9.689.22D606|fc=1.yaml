@@ -4,6 +4,9 @@ test_cases:
     DS_SLT_LINE_P_VARIATION: 310
   response: 6890462D6061F
 - expected_values:
+    DS_SLT_LINE_P_VARIATION: 320
+  response: 6890462D60620
+- expected_values:
     DS_SLT_LINE_P_VARIATION: 340
   response: 6890462D60622
 - expected_values:
