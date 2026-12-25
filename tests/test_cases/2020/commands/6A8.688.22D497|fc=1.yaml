@@ -1,6 +1,9 @@
 command_id: 6A8.688.22D497|fc=1
 test_cases:
 - expected_values:
+    DS_BAT_CURRENT: 0.92871
+  response: 6880762D497000003B7
+- expected_values:
     DS_BAT_CURRENT: 2.60938
   response: 6880762D49700000A70
 - expected_values:

@@ -1,6 +1,9 @@
 command_id: 6A6.686.22D407|fc=1
 test_cases:
 - expected_values:
+    DS_ACCEL_PEDAL_POS: 48
+  response: 6860462D40730
+- expected_values:
     DS_ACCEL_PEDAL_POS: 76
   response: 6860462D4074C
 - expected_values:

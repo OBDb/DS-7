@@ -1,6 +1,9 @@
 command_id: 6A8.688.22D4EC|fc=1
 test_cases:
 - expected_values:
+    DS_APPROXIMATE_POS: 9.99219
+  response: 6880562D4EC04FF
+- expected_values:
     DS_APPROXIMATE_POS: 10.0625
   response: 6880562D4EC0508
 - expected_values:
