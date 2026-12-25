@@ -1,6 +1,9 @@
 command_id: 6A8.688.22D41E|fc=1
 test_cases:
 - expected_values:
+    DS_ENG_OIL_LEVEL_SENS_V: 24.6
+  response: 6880562D41E007B
+- expected_values:
     DS_ENG_OIL_LEVEL_SENS_V: 39.6
   response: 6880562D41E00C6
 - expected_values:

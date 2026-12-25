@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     DS_ENG_CTRL_COMPUTER_V: 14.24
   response: 6880562D4220590
+- expected_values:
+    DS_ENG_CTRL_COMPUTER_V: 14.38
+  response: 6880562D422059E
