@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DS_VSS_6A8: 3.72656
   response: 6880562D40201DD
+- expected_values:
+    DS_VSS_6A8: 33.875
+  response: 6880562D40210F0

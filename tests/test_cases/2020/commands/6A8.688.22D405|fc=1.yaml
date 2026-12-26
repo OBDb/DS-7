@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_ACCEL_PEDAL_SIG_1_V: 0.3954
   response: 6880562D40507B9
+- expected_values:
+    DS_ACCEL_PEDAL_SIG_1_V: 1.3232
+  response: 6880562D40519D8

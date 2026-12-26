@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_DRIVER_PRESENCE: 0
   response: 6880462D72300
+- expected_values:
+    DS_DRIVER_PRESENCE: 1
+  response: 6880462D72301

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     DS_ENG_STOP_TIME: 63636
   response: 6880762D4770000F894
+- expected_values:
+    DS_ENG_STOP_TIME: 113994
+  response: 6880762D4770001BD4A
