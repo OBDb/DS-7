@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DS_ATMOSPHERIC_P: 1022
   response: 6880562D46503FE
+- expected_values:
+    DS_ATMOSPHERIC_P: 1027
+  response: 6880562D4650403

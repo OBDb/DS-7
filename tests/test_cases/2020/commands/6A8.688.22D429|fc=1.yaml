@@ -4,6 +4,9 @@ test_cases:
     DS_OIL_P: 1.064
   response: 6880562D4290428
 - expected_values:
+    DS_OIL_P: 1.066
+  response: 6880562D429042A
+- expected_values:
     DS_OIL_P: 1.073
   response: 6880562D4290431
 - expected_values:
