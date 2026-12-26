@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     DS_NUM_ACTIVATIONS_P: 28084
   response: 6890762D75800006DB4
+- expected_values:
+    DS_NUM_ACTIVATIONS_P: 28085
+  response: 6890762D75800006DB5

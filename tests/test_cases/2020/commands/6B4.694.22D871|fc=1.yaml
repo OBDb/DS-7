@@ -7,6 +7,9 @@ test_cases:
     DS_MAX_POWER_BAT_CAN_10: -498.62509
   response: 6940762D871000000B0
 - expected_values:
+    DS_MAX_POWER_BAT_CAN_10: -490.19594
+  response: 6940762D871000004E7
+- expected_values:
     DS_MAX_POWER_BAT_CAN_10: -489.95377
   response: 6940762D87100000506
 - expected_values:

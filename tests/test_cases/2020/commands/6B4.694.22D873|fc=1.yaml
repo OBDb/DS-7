@@ -10,6 +10,9 @@ test_cases:
     DS_MAX_POWER_BAT_CAN_PROVIDE_10: -492.45361
   response: 6940762D873000003C6
 - expected_values:
+    DS_MAX_POWER_BAT_CAN_PROVIDE_10: -490.83652
+  response: 6940762D87300000495
+- expected_values:
     DS_MAX_POWER_BAT_CAN_PROVIDE_10: -490.64904
   response: 6940762D873000004AD
 - expected_values:
