@@ -7,6 +7,9 @@ test_cases:
     DS_HV_BATT_SOC: 18
   response: 6940462D86312
 - expected_values:
+    DS_HV_BATT_SOC: 85
+  response: 6940462D86355
+- expected_values:
     DS_HV_BATT_SOC: 87
   response: 6940462D86357
 - expected_values:
