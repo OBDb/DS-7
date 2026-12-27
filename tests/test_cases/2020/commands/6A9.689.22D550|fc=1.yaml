@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     DS_AUTOMATIC_ATF_T: 41
   response: 6890462D55051
+- expected_values:
+    DS_AUTOMATIC_ATF_T: 68
+  response: 6890462D5506C

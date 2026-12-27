@@ -9,6 +9,10 @@ test_cases:
     DS_HV_BATT_V: 337.1
   response: 6940562D8150D2B
 - expected_values:
+    DS_HVBAT_VOLT: 211.5
+    DS_HV_BATT_V: 338.4
+  response: 6940562D8150D38
+- expected_values:
     DS_HVBAT_VOLT: 211.875
     DS_HV_BATT_V: 339
   response: 6940562D8150D3E

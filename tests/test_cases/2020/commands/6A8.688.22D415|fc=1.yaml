@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     DS_ECT_6A8: 63.95999
   response: 6880562D4150D2B
+- expected_values:
+    DS_ECT_6A8: 93.75999
+  response: 6880562D4150E55

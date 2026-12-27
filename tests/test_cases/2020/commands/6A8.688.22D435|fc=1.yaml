@@ -4,6 +4,9 @@ test_cases:
     DS_COMPUTER_T: 10
   response: 6880562D435000A
 - expected_values:
+    DS_COMPUTER_T: 17
+  response: 6880562D4350011
+- expected_values:
     DS_COMPUTER_T: 24
   response: 6880562D4350018
 - expected_values:

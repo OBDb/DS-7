@@ -4,5 +4,8 @@ test_cases:
     DS_ACCEL_PEDAL_POS_RECALCULATED: 0
   response: 6880562D4070000
 - expected_values:
+    DS_ACCEL_PEDAL_POS_RECALCULATED: 20
+  response: 6880562D4070A00
+- expected_values:
     DS_ACCEL_PEDAL_POS_RECALCULATED: 33
   response: 6880562D4071080

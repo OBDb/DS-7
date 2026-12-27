@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     DS_VSS_ESP: 22.61574
   response: 6820562D8020B4F
+- expected_values:
+    DS_VSS_ESP: 53.15285
+  response: 6820562D8021A94
+- expected_values:
+    DS_VSS_ESP: 67.33944
+  response: 6820562D80221AC

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     DS_CRUISE_CTRL_SET_SPD: 0
   response: 6880462D47500
+- expected_values:
+    DS_CRUISE_CTRL_SET_SPD: 48
+  response: 6880462D47530

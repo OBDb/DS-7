@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     DS_OIL_T: 40.75999
   response: 6880562D47D0C43
+- expected_values:
+    DS_OIL_T: 89.45999
+  response: 6880562D47D0E2A
