@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     DS_BAT_AVG_T: -19
   response: 6940462D87715
+- expected_values:
+    DS_BAT_AVG_T: -18
+  response: 6940462D87716

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     DS_AUTOMATIC_TRANS_OUTPUT_SHFT_MODE: 82368
   response: 6890562D6530586
+- expected_values:
+    DS_AUTOMATIC_TRANS_OUTPUT_SHFT_MODE: 87296
+  response: 6890562D65305D3
