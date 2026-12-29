@@ -21,6 +21,10 @@ test_cases:
     DS_L_HV_BATT_SOC_HI_RES: 14.55
   response: 6940562D86505AF
 - expected_values:
+    DS_HVBAT_KWH: 65.78125
+    DS_L_HV_BATT_SOC_HI_RES: 42.1
+  response: 6940562D8651072
+- expected_values:
     DS_HVBAT_KWH: 143.23438
     DS_L_HV_BATT_SOC_HI_RES: 91.67
   response: 6940562D86523CF

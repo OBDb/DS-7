@@ -4,29 +4,8 @@ test_cases:
     DS_AC_P: 8.497
   response: 6880562D4212131
 - expected_values:
-    DS_AC_P: 9.365
-  response: 6880562D4212495
-- expected_values:
-    DS_AC_P: 9.637
-  response: 6880562D42125A5
-- expected_values:
-    DS_AC_P: 9.691
-  response: 6880562D42125DB
-- expected_values:
-    DS_AC_P: 9.962
-  response: 6880562D42126EA
-- expected_values:
-    DS_AC_P: 11.482
-  response: 6880562D4212CDA
-- expected_values:
-    DS_AC_P: 11.862
-  response: 6880562D4212E56
-- expected_values:
-    DS_AC_P: 13.599
-  response: 6880562D421351F
-- expected_values:
-    DS_AC_P: 13.708
-  response: 6880562D421358C
+    DS_AC_P: 12.785
+  response: 6880562D42131F1
 - expected_values:
     DS_AC_P: 14.088
   response: 6880562D4213708

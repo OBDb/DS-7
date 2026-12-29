@@ -10,6 +10,9 @@ test_cases:
     DS_CRANK_SPD: 796
   response: 6880562D4620638
 - expected_values:
+    DS_CRANK_SPD: 796.5
+  response: 6880562D4620639
+- expected_values:
     DS_CRANK_SPD: 805.5
   response: 6880562D462064B
 - expected_values:

@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     DS_VEH_HOUR_METER: 17643074.8
   response: 6890762D8010A841E9C
+- expected_values:
+    DS_VEH_HOUR_METER: 17647219.4
+  response: 6890762D8010A84C082

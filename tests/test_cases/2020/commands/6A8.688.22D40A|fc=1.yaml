@@ -22,6 +22,9 @@ test_cases:
     DS_ECT_CORRECTED: 88
   response: 6880562D40A0058
 - expected_values:
+    DS_ECT_CORRECTED: 92
+  response: 6880562D40A005C
+- expected_values:
     DS_ECT_CORRECTED: 93
   response: 6880562D40A005D
 - expected_values:

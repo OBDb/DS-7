@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     DS_BAT_MIN_UNIT_T: 23
   response: 6940462D87D3F
+- expected_values:
+    DS_BAT_MIN_UNIT_T: 25
+  response: 6940462D87D41

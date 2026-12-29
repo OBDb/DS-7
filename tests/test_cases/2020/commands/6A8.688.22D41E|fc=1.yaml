@@ -13,5 +13,8 @@ test_cases:
     DS_ENG_OIL_LEVEL_SENS_V: 105.8
   response: 6880562D41E0211
 - expected_values:
+    DS_ENG_OIL_LEVEL_SENS_V: 174
+  response: 6880562D41E0366
+- expected_values:
     DS_ENG_OIL_LEVEL_SENS_V: 762
   response: 6880562D41E0EE2

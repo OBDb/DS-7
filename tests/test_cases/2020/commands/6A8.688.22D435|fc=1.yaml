@@ -16,6 +16,9 @@ test_cases:
     DS_COMPUTER_T: 33
   response: 6880562D4350021
 - expected_values:
+    DS_COMPUTER_T: 61
+  response: 6880562D435003D
+- expected_values:
     DS_COMPUTER_T: 67
   response: 6880562D4350043
 - expected_values:
@@ -24,3 +27,6 @@ test_cases:
 - expected_values:
     DS_COMPUTER_T: 71
   response: 6880562D4350047
+- expected_values:
+    DS_COMPUTER_T: 78
+  response: 6880562D435004E

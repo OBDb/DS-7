@@ -13,5 +13,8 @@ test_cases:
     DS_ENG_OP_MODE: 800
   response: 6890562D5531900
 - expected_values:
+    DS_ENG_OP_MODE: 808
+  response: 6890562D5531940
+- expected_values:
     DS_ENG_OP_MODE: 1398
   response: 6890562D5532BB0

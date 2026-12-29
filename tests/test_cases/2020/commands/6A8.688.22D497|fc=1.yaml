@@ -7,8 +7,8 @@ test_cases:
     DS_BAT_CURRENT: 0.48926
   response: 6880762D497000001F5
 - expected_values:
-    DS_BAT_CURRENT: 7.2998
-  response: 6880762D49700001D33
+    DS_BAT_CURRENT: 0.53516
+  response: 6880762D49700000224
 - expected_values:
     DS_BAT_CURRENT: -13.37988
   response: 6880762D497FFFFCA7B
