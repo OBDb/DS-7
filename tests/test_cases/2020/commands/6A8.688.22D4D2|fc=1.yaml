@@ -13,11 +13,17 @@ test_cases:
     DS_INDICATED_ENG_TQ: 20.1875
   response: 6880562D4D20143
 - expected_values:
+    DS_INDICATED_ENG_TQ: 20.375
+  response: 6880562D4D20146
+- expected_values:
     DS_INDICATED_ENG_TQ: 21.0625
   response: 6880562D4D20151
 - expected_values:
     DS_INDICATED_ENG_TQ: 21.1875
   response: 6880562D4D20153
+- expected_values:
+    DS_INDICATED_ENG_TQ: 21.875
+  response: 6880562D4D2015E
 - expected_values:
     DS_INDICATED_ENG_TQ: 34.3125
   response: 6880562D4D20225

@@ -13,11 +13,17 @@ test_cases:
     DS_OIL_P_REGULATION: 608.3
   response: 6880562D43B17C3
 - expected_values:
+    DS_OIL_P_REGULATION: 625.1
+  response: 6880562D43B186B
+- expected_values:
     DS_OIL_P_REGULATION: 631
   response: 6880562D43B18A6
 - expected_values:
     DS_OIL_P_REGULATION: 642
   response: 6880562D43B1914
+- expected_values:
+    DS_OIL_P_REGULATION: 679.7
+  response: 6880562D43B1A8D
 - expected_values:
     DS_OIL_P_REGULATION: 684.6
   response: 6880562D43B1ABE

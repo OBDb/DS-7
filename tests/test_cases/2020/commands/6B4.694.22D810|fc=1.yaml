@@ -13,6 +13,9 @@ test_cases:
     DS_HVBAT_SOC_RAW: 0.15039
   response: 6940562D810004D
 - expected_values:
+    DS_HVBAT_SOC_RAW: 0.33008
+  response: 6940562D81000A9
+- expected_values:
     DS_HVBAT_SOC_RAW: 0.66016
   response: 6940562D8100152
 - expected_values:

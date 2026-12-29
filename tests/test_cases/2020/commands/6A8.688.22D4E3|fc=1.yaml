@@ -22,5 +22,11 @@ test_cases:
     DS_TQ_CORRESPONDING: -17.6875
   response: 6880562D4E3FEE5
 - expected_values:
+    DS_TQ_CORRESPONDING: -16.625
+  response: 6880562D4E3FEF6
+- expected_values:
     DS_TQ_CORRESPONDING: -16.5
   response: 6880562D4E3FEF8
+- expected_values:
+    DS_TQ_CORRESPONDING: -16.4375
+  response: 6880562D4E3FEF9

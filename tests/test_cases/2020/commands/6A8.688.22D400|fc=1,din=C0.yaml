@@ -7,6 +7,12 @@ test_cases:
     DS_RPM: 789
   response: 6880562D4000315
 - expected_values:
+    DS_RPM: 796
+  response: 6880562D400031C
+- expected_values:
+    DS_RPM: 802
+  response: 6880562D4000322
+- expected_values:
     DS_RPM: 803
   response: 6880562D4000323
 - expected_values:

@@ -16,5 +16,8 @@ test_cases:
     DS_ECT_6A9: 85
   response: 6890462D5557D
 - expected_values:
+    DS_ECT_6A9: 92
+  response: 6890462D55584
+- expected_values:
     DS_ECT_6A9: 95
   response: 6890462D55587
