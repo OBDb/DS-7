@@ -2,33 +2,37 @@ command_id: 6B4.694.22D815|fc=1
 test_cases:
 - expected_values:
     DS_HVBAT_VOLT: 209.375
-    DS_HV_BATT_V: 335
+    DS_L_HV_BATT_V: 335
   response: 6940562D8150D16
 - expected_values:
     DS_HVBAT_VOLT: 210.6875
-    DS_HV_BATT_V: 337.1
+    DS_L_HV_BATT_V: 337.1
   response: 6940562D8150D2B
 - expected_values:
     DS_HVBAT_VOLT: 211.5
-    DS_HV_BATT_V: 338.4
+    DS_L_HV_BATT_V: 338.4
   response: 6940562D8150D38
 - expected_values:
     DS_HVBAT_VOLT: 211.875
-    DS_HV_BATT_V: 339
+    DS_L_HV_BATT_V: 339
   response: 6940562D8150D3E
 - expected_values:
+    DS_HVBAT_VOLT: 212.5625
+    DS_L_HV_BATT_V: 340.1
+  response: 6940562D8150D49
+- expected_values:
     DS_HVBAT_VOLT: 232.5
-    DS_HV_BATT_V: 372
+    DS_L_HV_BATT_V: 372
   response: 6940562D8150E88
 - expected_values:
     DS_HVBAT_VOLT: 241.5625
-    DS_HV_BATT_V: 386.5
+    DS_L_HV_BATT_V: 386.5
   response: 6940562D8150F19
 - expected_values:
     DS_HVBAT_VOLT: 242.125
-    DS_HV_BATT_V: 387.4
+    DS_L_HV_BATT_V: 387.4
   response: 6940562D8150F22
 - expected_values:
     DS_HVBAT_VOLT: 248.8125
-    DS_HV_BATT_V: 398.1
+    DS_L_HV_BATT_V: 398.1
   response: 6940562D8150F8D

@@ -1,8 +1,14 @@
 command_id: 6B4.694.22D49C|fc=1
 test_cases:
 - expected_values:
+    DS_L_E_ODO: 102.08984
     DS_ODO: 104.54
   response: 6940762D49C0001985C
 - expected_values:
+    DS_L_E_ODO: 102.30957
     DS_ODO: 104.765
   response: 6940762D49C0001993D
+- expected_values:
+    DS_L_E_ODO: 102.4082
+    DS_ODO: 104.866
+  response: 6940762D49C000199A2

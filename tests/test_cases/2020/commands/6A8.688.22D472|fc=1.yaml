@@ -2,13 +2,21 @@ command_id: 6A8.688.22D472|fc=1
 test_cases:
 - expected_values:
     DS_LOW_P_FUEL_PMP: 6
+    DS_L_LOW_P_FUEL_PMP: 600
   response: 6880562D4720258
 - expected_values:
     DS_LOW_P_FUEL_PMP: 12.24
+    DS_L_LOW_P_FUEL_PMP: 1224
   response: 6880562D47204C8
 - expected_values:
+    DS_LOW_P_FUEL_PMP: 13.06
+    DS_L_LOW_P_FUEL_PMP: 1306
+  response: 6880562D472051A
+- expected_values:
     DS_LOW_P_FUEL_PMP: 13.31
+    DS_L_LOW_P_FUEL_PMP: 1331
   response: 6880562D4720533
 - expected_values:
     DS_LOW_P_FUEL_PMP: 16.11
+    DS_L_LOW_P_FUEL_PMP: 1611
   response: 6880562D472064B

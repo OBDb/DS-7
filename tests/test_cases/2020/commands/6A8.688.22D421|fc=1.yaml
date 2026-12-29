@@ -21,3 +21,12 @@ test_cases:
 - expected_values:
     DS_AC_P: 11.862
   response: 6880562D4212E56
+- expected_values:
+    DS_AC_P: 13.599
+  response: 6880562D421351F
+- expected_values:
+    DS_AC_P: 13.708
+  response: 6880562D421358C
+- expected_values:
+    DS_AC_P: 14.088
+  response: 6880562D4213708

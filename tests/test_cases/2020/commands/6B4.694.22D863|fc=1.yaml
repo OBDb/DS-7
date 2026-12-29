@@ -2,19 +2,29 @@ command_id: 6B4.694.22D863|fc=1
 test_cases:
 - expected_values:
     DS_HV_BATT_SOC: 17
+    DS_L_HV_BATT_SOC: 17
   response: 6940462D86311
 - expected_values:
     DS_HV_BATT_SOC: 18
+    DS_L_HV_BATT_SOC: 18
   response: 6940462D86312
 - expected_values:
     DS_HV_BATT_SOC: 19
+    DS_L_HV_BATT_SOC: 19
   response: 6940462D86313
 - expected_values:
+    DS_HV_BATT_SOC: 20
+    DS_L_HV_BATT_SOC: 20
+  response: 6940462D86314
+- expected_values:
     DS_HV_BATT_SOC: 85
+    DS_L_HV_BATT_SOC: 85
   response: 6940462D86355
 - expected_values:
     DS_HV_BATT_SOC: 87
+    DS_L_HV_BATT_SOC: 87
   response: 6940462D86357
 - expected_values:
     DS_HV_BATT_SOC: 98
+    DS_L_HV_BATT_SOC: 98
   response: 6940462D86362

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     DS_NUM_GEAR_ENGAGEMENTS_4: 284478
   response: 6890762D74A0004573E
+- expected_values:
+    DS_NUM_GEAR_ENGAGEMENTS_4: 284892
+  response: 6890762D74A000458DC

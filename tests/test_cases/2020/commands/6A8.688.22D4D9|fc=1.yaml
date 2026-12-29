@@ -4,23 +4,8 @@ test_cases:
     DS_TURBOCHARGER_P_MEAS: 3693
   response: 6880562D4D90E6D
 - expected_values:
-    DS_TURBOCHARGER_P_MEAS: 8666
-  response: 6880562D4D921DA
-- expected_values:
-    DS_TURBOCHARGER_P_MEAS: 12039
-  response: 6880562D4D92F07
-- expected_values:
-    DS_TURBOCHARGER_P_MEAS: 12837
-  response: 6880562D4D93225
-- expected_values:
-    DS_TURBOCHARGER_P_MEAS: 13037
-  response: 6880562D4D932ED
-- expected_values:
     DS_TURBOCHARGER_P_MEAS: 13048
   response: 6880562D4D932F8
 - expected_values:
     DS_TURBOCHARGER_P_MEAS: 13059
   response: 6880562D4D93303
-- expected_values:
-    DS_TURBOCHARGER_P_MEAS: 13137
-  response: 6880562D4D93351

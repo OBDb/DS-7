@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     DS_AAT_6A8: 13
   response: 6880562D414000D
+- expected_values:
+    DS_AAT_6A8: 14
+  response: 6880562D414000E
+- expected_values:
+    DS_AAT_6A8: 15
+  response: 6880562D414000F

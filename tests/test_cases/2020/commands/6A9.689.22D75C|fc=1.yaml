@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DS_NUM_GEAR_ENGAGEMENTS_8: 58405
   response: 6890762D75C0000E425
+- expected_values:
+    DS_NUM_GEAR_ENGAGEMENTS_8: 58413
+  response: 6890762D75C0000E42D
