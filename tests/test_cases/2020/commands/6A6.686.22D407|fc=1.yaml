@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     DS_ACCEL_PEDAL_POS: 116
   response: 6860462D40774
+- expected_values:
+    DS_ACCEL_PEDAL_POS: 117
+  response: 6860462D40775
+- expected_values:
+    DS_ACCEL_PEDAL_POS: 118
+  response: 6860462D40776

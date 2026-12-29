@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     DS_NUM_ACTIVATIONS_C4: 1900937
   response: 6890762D759001D0189
+- expected_values:
+    DS_NUM_ACTIVATIONS_C4: 1902507
+  response: 6890762D759001D07AB

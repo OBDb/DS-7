@@ -1,29 +1,14 @@
 command_id: 6A8.688.22D497|fc=1
 test_cases:
 - expected_values:
-    DS_BAT_CURRENT: 0.82227
-  response: 6880762D4970000034A
+    DS_BAT_CURRENT: 0.4834
+  response: 6880762D497000001EF
 - expected_values:
-    DS_BAT_CURRENT: 0.92871
-  response: 6880762D497000003B7
-- expected_values:
-    DS_BAT_CURRENT: 2.16992
-  response: 6880762D497000008AE
-- expected_values:
-    DS_BAT_CURRENT: 2.60938
-  response: 6880762D49700000A70
+    DS_BAT_CURRENT: 0.48926
+  response: 6880762D497000001F5
 - expected_values:
     DS_BAT_CURRENT: 7.2998
   response: 6880762D49700001D33
-- expected_values:
-    DS_BAT_CURRENT: 17.3291
-  response: 6880762D49700004551
-- expected_values:
-    DS_BAT_CURRENT: 19.21973
-  response: 6880762D49700004CE1
-- expected_values:
-    DS_BAT_CURRENT: 39.20996
-  response: 6880762D49700009CD7
 - expected_values:
     DS_BAT_CURRENT: -13.37988
   response: 6880762D497FFFFCA7B

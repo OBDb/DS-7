@@ -4,6 +4,15 @@ test_cases:
     DS_CRANK_SPD_DETERMINED: 0
   response: 6880562D4990000
 - expected_values:
+    DS_CRANK_SPD_DETERMINED: 798.5
+  response: 6880562D499063D
+- expected_values:
+    DS_CRANK_SPD_DETERMINED: 806.5
+  response: 6880562D499064D
+- expected_values:
+    DS_CRANK_SPD_DETERMINED: 808.5
+  response: 6880562D4990651
+- expected_values:
     DS_CRANK_SPD_DETERMINED: 832.5
   response: 6880562D4990681
 - expected_values:

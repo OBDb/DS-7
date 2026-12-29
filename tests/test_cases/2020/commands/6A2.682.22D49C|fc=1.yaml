@@ -1,11 +1,18 @@
 command_id: 6A2.682.22D49C|fc=1
 test_cases:
 - expected_values:
+    DS_L_E_ODO_6A2: 408
     DS_ODO_6A2: 104540
   response: 6820762D49C0001985C
 - expected_values:
+    DS_L_E_ODO_6A2: 409
     DS_ODO_6A2: 104765
   response: 6820762D49C0001993D
 - expected_values:
+    DS_L_E_ODO_6A2: 409
     DS_ODO_6A2: 104767
   response: 6820762D49C0001993F
+- expected_values:
+    DS_L_E_ODO_6A2: 409
+    DS_ODO_6A2: 104866
+  response: 6820762D49C000199A2

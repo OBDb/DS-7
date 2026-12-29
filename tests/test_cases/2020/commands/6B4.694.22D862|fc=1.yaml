@@ -1,17 +1,20 @@
 command_id: 6B4.694.22D862|fc=1
 test_cases:
 - expected_values:
-    DS_HV_BATT_SOC_MIN: 16
+    DS_L_HV_BATT_SOC_MIN: 16
   response: 6940462D86210
 - expected_values:
-    DS_HV_BATT_SOC_MIN: 17
+    DS_L_HV_BATT_SOC_MIN: 17
   response: 6940462D86211
 - expected_values:
-    DS_HV_BATT_SOC_MIN: 83
+    DS_L_HV_BATT_SOC_MIN: 18
+  response: 6940462D86212
+- expected_values:
+    DS_L_HV_BATT_SOC_MIN: 83
   response: 6940462D86253
 - expected_values:
-    DS_HV_BATT_SOC_MIN: 85
+    DS_L_HV_BATT_SOC_MIN: 85
   response: 6940462D86255
 - expected_values:
-    DS_HV_BATT_SOC_MIN: 96
+    DS_L_HV_BATT_SOC_MIN: 96
   response: 6940462D86260

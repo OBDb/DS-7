@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     DS_TURBOCHARGER_POS: 99.77
   response: 6880562D4EA26F9
+- expected_values:
+    DS_TURBOCHARGER_POS: 100
+  response: 6880562D4EA2710

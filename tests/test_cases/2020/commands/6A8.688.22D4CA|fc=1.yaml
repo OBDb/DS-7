@@ -4,26 +4,11 @@ test_cases:
     DS_DATE: 17210462.4
   response: 6880762D4CA0A421BB0
 - expected_values:
-    DS_DATE: 17210559.4
-  response: 6880762D4CA0A421F7A
-- expected_values:
-    DS_DATE: 17210604.4
-  response: 6880762D4CA0A42213C
-- expected_values:
-    DS_DATE: 17210627.4
-  response: 6880762D4CA0A422222
-- expected_values:
-    DS_DATE: 17226422.3
-  response: 6880762D4CA0A448B1F
-- expected_values:
-    DS_DATE: 17290144.4
-  response: 6880762D4CA0A4E4444
-- expected_values:
-    DS_DATE: 17290191.4
-  response: 6880762D4CA0A4E461A
-- expected_values:
     DS_DATE: 17404340.7
   response: 6880762D4CA0A5FB10F
 - expected_values:
     DS_DATE: 17484020.2
   response: 6880762D4CA0A6BD98A
+- expected_values:
+    DS_DATE: 17643001.7
+  response: 6880762D4CA0A841BC1

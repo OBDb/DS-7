@@ -4,6 +4,15 @@ test_cases:
     DS_OIL_P_REFERENCE: 0
   response: 6880562D4640000
 - expected_values:
+    DS_OIL_P_REFERENCE: 2.822
+  response: 6880562D4640B06
+- expected_values:
+    DS_OIL_P_REFERENCE: 2.823
+  response: 6880562D4640B07
+- expected_values:
+    DS_OIL_P_REFERENCE: 2.847
+  response: 6880562D4640B1F
+- expected_values:
     DS_OIL_P_REFERENCE: 3.349
   response: 6880562D4640D15
 - expected_values:

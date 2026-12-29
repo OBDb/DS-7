@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     DS_NUM_SHIFT_SOLENOID_ACTIVATIONS_SC3: 22927
   response: 6890762D7530000598F
+- expected_values:
+    DS_NUM_SHIFT_SOLENOID_ACTIVATIONS_SC3: 22958
+  response: 6890762D753000059AE

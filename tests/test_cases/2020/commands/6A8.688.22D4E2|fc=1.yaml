@@ -7,6 +7,12 @@ test_cases:
     DS_ESTIMATED_TQ: 0.875
   response: 6880562D4E2000E
 - expected_values:
+    DS_ESTIMATED_TQ: 2.4375
+  response: 6880562D4E20027
+- expected_values:
+    DS_ESTIMATED_TQ: 2.5
+  response: 6880562D4E20028
+- expected_values:
     DS_ESTIMATED_TQ: 3.0625
   response: 6880562D4E20031
 - expected_values:

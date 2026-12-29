@@ -1,26 +1,29 @@
 command_id: 6B4.694.22D804|fc=1
 test_cases:
 - expected_values:
-    DS_HV_BUS_V: 0
+    DS_L_HV_BUS_V: 0
   response: 6940562D8040000
 - expected_values:
-    DS_HV_BUS_V: 334.5
+    DS_L_HV_BUS_V: 334.5
   response: 6940562D8040D11
 - expected_values:
-    DS_HV_BUS_V: 336.6
+    DS_L_HV_BUS_V: 336.6
   response: 6940562D8040D26
 - expected_values:
-    DS_HV_BUS_V: 339
+    DS_L_HV_BUS_V: 339
   response: 6940562D8040D3E
 - expected_values:
-    DS_HV_BUS_V: 374.6
+    DS_L_HV_BUS_V: 339.8
+  response: 6940562D8040D46
+- expected_values:
+    DS_L_HV_BUS_V: 374.6
   response: 6940562D8040EA2
 - expected_values:
-    DS_HV_BUS_V: 377.1
+    DS_L_HV_BUS_V: 377.1
   response: 6940562D8040EBB
 - expected_values:
-    DS_HV_BUS_V: 387
+    DS_L_HV_BUS_V: 387
   response: 6940562D8040F1E
 - expected_values:
-    DS_HV_BUS_V: 397.5
+    DS_L_HV_BUS_V: 397.5
   response: 6940562D8040F87

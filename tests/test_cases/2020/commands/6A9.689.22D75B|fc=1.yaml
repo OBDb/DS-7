@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     DS_NUM_ACTIVATIONS_GEAR_7: 156415
   response: 6890762D75B000262FF
+- expected_values:
+    DS_NUM_ACTIVATIONS_GEAR_7: 156524
+  response: 6890762D75B0002636C
